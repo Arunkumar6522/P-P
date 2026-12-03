@@ -1,0 +1,30 @@
+import type { Metadata } from "next";
+import { Inter, Poppins, Playfair_Display } from "next/font/google";
+import "@fortawesome/fontawesome-free/css/all.min.css";
+import "./globals.css";
+import Header from "@/components/layout/Header";
+import Footer from "@/components/layout/Footer";
+import { site } from "@/lib/site";
+
+const inter = Inter({ subsets: ["latin"], weight: ["400", "500", "600"], variable: "--font-inter" });
+const poppins = Poppins({ subsets: ["latin"], weight: ["600", "700"], variable: "--font-poppins" });
+const playfair = Playfair_Display({ subsets: ["latin"], weight: ["600", "700"], style: ["italic"], variable: "--font-playfair" });
+
+export const metadata: Metadata = {
+  title: { default: `${site.legalName} | ${site.tagline}`, template: `%s | ${site.name}` },
+  description:
+    "P&P Prime Exim – your trusted global trade partner. Importing and exporting quality products with sourcing, documentation and logistics handled end to end.",
+  icons: { icon: "/images/logo.png" },
+};
+
+export default function RootLayout({ children }: { children: React.ReactNode }) {
+  return (
+    <html lang="en" className={`${inter.variable} ${poppins.variable} ${playfair.variable}`}>
+      <body>
+        <Header />
+        <main className="pt-[80px] md:pt-[136px] page-fade">{children}</main>
+        <Footer />
+      </body>
+    </html>
+  );
+}
