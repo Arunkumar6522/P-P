@@ -2,11 +2,12 @@ export const site = {
   name: "P&P Prime Exim",
   legalName: "P&P Prime Exim Private Limited",
   tagline: "Passion & Perfection",
-  // Placeholders – replace with real details.
-  email: "info@pnpprimeexim.com",
-  phone: "+91 00000 00000",
+  email: "info@ppexim.com",
+  phone: "+91 95974 78049",
   address: "Your office address here",
   hours: "Mon – Sat, 9:30 AM – 6:30 PM",
+  googleAnalyticsId: "G-73VEVKCNN1",
+  blogUrl: "https://ppexim.blogspot.com/",
 };
 
 export const navLinks = [
@@ -14,6 +15,7 @@ export const navLinks = [
   { href: "/about", label: "About Us" },
   { href: "/import", label: "Import" },
   { href: "/export", label: "Export" },
+  { href: "/blog", label: "Blog" },
   { href: "/contact", label: "Contact Us" },
 ] as const;
 

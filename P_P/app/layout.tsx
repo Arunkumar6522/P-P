@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Script from "next/script";
 import { Inter, Poppins, Playfair_Display } from "next/font/google";
 import "@fortawesome/fontawesome-free/css/all.min.css";
 import "./globals.css";
@@ -14,12 +15,30 @@ export const metadata: Metadata = {
   title: { default: `${site.legalName} | ${site.tagline}`, template: `%s | ${site.name}` },
   description:
     "P&P Prime Exim – your trusted global trade partner. Importing and exporting quality products with sourcing, documentation and logistics handled end to end.",
-  icons: { icon: "/images/logo.png" },
+  icons: {
+    icon: "/image.png",
+    shortcut: "/image.png",
+    apple: "/image.png",
+  },
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
     <html lang="en" className={`${inter.variable} ${poppins.variable} ${playfair.variable}`}>
+      <head>
+        <Script
+          src={`https://www.googletagmanager.com/gtag/js?id=${site.googleAnalyticsId}`}
+          strategy="afterInteractive"
+        />
+        <Script id="google-analytics" strategy="afterInteractive">
+          {`
+            window.dataLayer = window.dataLayer || [];
+            function gtag(){dataLayer.push(arguments);}
+            gtag('js', new Date());
+            gtag('config', '${site.googleAnalyticsId}');
+          `}
+        </Script>
+      </head>
       <body>
         <Header />
         <main className="pt-[80px] md:pt-[136px] page-fade">{children}</main>

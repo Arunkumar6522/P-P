@@ -21,9 +21,7 @@ export default function ContactPage() {
                 <div className="flex gap-4"><i className="fa-solid fa-clock text-[#C9A227] mt-1" /><span>{site.hours}</span></div>
               </div>
             </div>
-            <div className="bg-[#F5F7FA] border border-[#E8E8E8] rounded-[8px] p-6 text-[13px]">
-              <i className="fa-solid fa-circle-info text-[#C9A227] mr-2" />Contact details above are placeholders — edit them in <code>lib/site.ts</code>.
-            </div>
+
           </div>
           <QuoteForm />
         </div>
