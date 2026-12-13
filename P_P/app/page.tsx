@@ -1,7 +1,8 @@
 import Hero from "@/components/home/Hero";
 import Directions from "@/components/home/Directions";
 import WhyChoose from "@/components/home/WhyChoose";
-import Process from "@/components/home/Process";
+import ProductsPreview from "@/components/home/ProductsPreview";
+import GlobalVision from "@/components/home/GlobalVision";
 import CtaBand from "@/components/ui/CtaBand";
 
 export default function HomePage() {
@@ -10,11 +11,12 @@ export default function HomePage() {
       <Hero />
       <Directions />
       <WhyChoose />
-      <Process />
+      <ProductsPreview />
+      <GlobalVision />
       <CtaBand
-        title="Ready to move your next shipment?"
-        text="Tell us what you need to import or export and we'll come back with a quote within one working day."
-        button="REQUEST A QUOTE"
+        title="Let's Connect"
+        text="Your Trusted Partner in Indian Agricultural Exports. Let's build lasting business relationships together."
+        button="GET IN TOUCH"
       />
     </>
   );

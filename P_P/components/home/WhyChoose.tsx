@@ -6,7 +6,7 @@ export default function WhyChoose() {
       <div className="max-w-container">
         <div className="text-center mb-10 md:mb-14">
           <h2 className="text-[#1A1A1A] font-poppins font-semibold text-[26px] md:text-[34px]">Why Choose {site.name}</h2>
-          <p className="text-[#666] mt-2">Built around transparency, speed and compliance</p>
+          <p className="text-[#666] mt-2">Why businesses choose us as their export partner</p>
         </div>
         <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
           {whyChoose.map((w) => (

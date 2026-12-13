@@ -13,11 +13,13 @@ export default function Footer() {
               <span className="font-poppins font-bold text-2xl text-[#C9A227] uppercase">P&amp;P PRIME EXIM</span>
             </div>
             <p className="font-display italic text-[#C9A227]/80 mt-1">{site.tagline}</p>
-            <p className="text-[14px] leading-[1.7] mt-4">Reliable import and export trading — sourcing, documentation and logistics under one roof.</p>
+            <p className="text-[14px] leading-[1.7] mt-4">
+              India-based exporter of premium spices and agricultural products. Quality, reliability and trusted partnerships.
+            </p>
             <div className="flex gap-4 mt-5 text-lg">
               <a href="#" aria-label="LinkedIn" className="hover:text-[#C9A227]"><i className="fa-brands fa-linkedin-in" /></a>
               <a href="#" aria-label="Twitter" className="hover:text-[#C9A227]"><i className="fa-brands fa-twitter" /></a>
-              <a href="#" aria-label="WhatsApp" className="hover:text-[#C9A227]"><i className="fa-brands fa-whatsapp" /></a>
+              <a href={`https://wa.me/${site.phone.replace(/[^0-9]/g, '')}`} aria-label="WhatsApp" className="hover:text-[#C9A227]"><i className="fa-brands fa-whatsapp" /></a>
             </div>
           </div>
           <div>
@@ -25,26 +27,40 @@ export default function Footer() {
             <ul className="space-y-2 text-[14px]">
               <li><Link href="/" className="hover:text-[#C9A227]">Home</Link></li>
               <li><Link href="/about" className="hover:text-[#C9A227]">About Us</Link></li>
+              <li><Link href="/quality" className="hover:text-[#C9A227]">Quality & Sourcing</Link></li>
               <li><Link href="/contact" className="hover:text-[#C9A227]">Contact Us</Link></li>
             </ul>
           </div>
           <div>
-            <h4 className="font-poppins font-semibold text-white mb-4">Services</h4>
+            <h4 className="font-poppins font-semibold text-white mb-4">Products</h4>
             <ul className="space-y-2 text-[14px]">
-              <li><Link href="/import" className="hover:text-[#C9A227]">Import</Link></li>
-              <li><Link href="/export" className="hover:text-[#C9A227]">Export</Link></li>
-              <li><Link href="/contact" className="hover:text-[#C9A227]">Request a Quote</Link></li>
+              <li><Link href="/products#turmeric" className="hover:text-[#C9A227]">Turmeric</Link></li>
+              <li><Link href="/products#red-chilli" className="hover:text-[#C9A227]">Red Chilli</Link></li>
+              <li><Link href="/products#mango" className="hover:text-[#C9A227]">Mango</Link></li>
+              <li><Link href="/products#other" className="hover:text-[#C9A227]">Other Products</Link></li>
             </ul>
           </div>
           <div>
             <h4 className="font-poppins font-semibold text-white mb-4">Contact</h4>
             <ul className="space-y-2 text-[14px]">
-              <li><i className="fa-solid fa-envelope text-[#C9A227] mr-2" />{site.email}</li>
-              <li><i className="fa-solid fa-phone text-[#C9A227] mr-2" />{site.phone}</li>
+              <li>
+                <i className="fa-solid fa-envelope text-[#C9A227] mr-2" />
+                <a href={`mailto:${site.email}`} className="hover:text-[#C9A227]">{site.email}</a>
+              </li>
+              <li>
+                <i className="fa-solid fa-phone text-[#C9A227] mr-2" />
+                <a href={`tel:${site.phone.replace(/\s/g, '')}`} className="hover:text-[#C9A227]">{site.phone}</a>
+              </li>
+              <li>
+                <i className="fa-brands fa-whatsapp text-[#C9A227] mr-2" />
+                <a href={`https://wa.me/${site.phone.replace(/[^0-9]/g, '')}`} className="hover:text-[#C9A227]">WhatsApp</a>
+              </li>
             </ul>
           </div>
         </div>
-        <div className="pt-6 text-[13px] text-center md:text-left">© {new Date().getFullYear()} {site.legalName}. All rights reserved.</div>
+        <div className="pt-6 text-[13px] text-center md:text-left">
+          © {new Date().getFullYear()} {site.legalName}. All rights reserved.
+        </div>
       </div>
     </footer>
   );
