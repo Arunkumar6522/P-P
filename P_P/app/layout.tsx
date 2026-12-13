@@ -39,7 +39,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           `}
         </Script>
       </head>
-      <body>
+      <body suppressHydrationWarning>
         <Header />
         <main className="pt-[80px] md:pt-[136px] page-fade">{children}</main>
         <Footer />

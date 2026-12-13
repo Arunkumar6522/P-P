@@ -1,4 +1,3 @@
-import Image from "next/image";
 import Link from "next/link";
 import { site } from "@/lib/site";
 
@@ -8,11 +7,11 @@ export default function Footer() {
       <div className="max-w-container">
         <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-10 pb-10 border-b border-white/10">
           <div>
-            <div className="flex items-center gap-3 mb-2">
-              <Image src="/images/logo.png" alt="P&P Prime Exim logo" width={50} height={46} className="h-[50px] w-auto" />
-              <span className="font-poppins font-bold text-2xl text-[#C9A227] uppercase">P&amp;P PRIME EXIM</span>
+            <div className="mb-3">
+              <span className="font-poppins font-bold text-2xl text-white uppercase">P&amp;P PRIME EXIM</span>
+              <span className="block text-[10px] tracking-[2px] text-white/60 font-semibold mt-1">PRIVATE LIMITED</span>
             </div>
-            <p className="font-display italic text-[#C9A227]/80 mt-1">{site.tagline}</p>
+            <p className="font-display italic text-[#C9A227] text-[15px]">{site.tagline}</p>
             <p className="text-[14px] leading-[1.7] mt-4">
               India-based exporter of premium spices and agricultural products. Quality, reliability and trusted partnerships.
             </p>
