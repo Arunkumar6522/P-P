@@ -49,7 +49,7 @@ export default function AboutPage() {
             </div>
           </div>
           <div className="relative rounded-[8px] overflow-hidden shadow-xl h-[360px] md:h-[440px]">
-            <Image src="/images/hero-bg.png" alt="Indian Spices" fill sizes="(min-width:1024px) 50vw, 100vw" className="object-cover" />
+            <Image src="/images/spices.jpg" alt="Indian Spices" fill sizes="(min-width:1024px) 50vw, 100vw" className="object-cover" />
             <div className="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-[#1E3A5F]/90 to-transparent p-6 text-white font-poppins font-semibold">
               Premium Indian Agricultural Products
             </div>

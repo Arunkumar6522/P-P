@@ -5,10 +5,12 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useState } from "react";
 import { navLinks, site } from "@/lib/site";
+import { useQuoteModal } from "@/components/QuoteModalProvider";
 
 export default function Header() {
   const pathname = usePathname();
   const [open, setOpen] = useState(false);
+  const { openQuoteModal } = useQuoteModal();
   const isActive = (href: string) => (href === "/" ? pathname === "/" : pathname.startsWith(href));
 
   return (
@@ -25,7 +27,7 @@ export default function Header() {
               <div className="flex items-center gap-4">
                 <a href="#" aria-label="LinkedIn"><i className="fa-brands fa-linkedin-in hover:text-[#C9A227]" /></a>
                 <a href="#" aria-label="Twitter"><i className="fa-brands fa-twitter hover:text-[#C9A227]" /></a>
-                <a href="#" aria-label="WhatsApp"><i className="fa-brands fa-whatsapp hover:text-[#C9A227]" /></a>
+                <a href={`https://wa.me/${site.phone.replace(/[^0-9]/g, '')}`} aria-label="WhatsApp"><i className="fa-brands fa-whatsapp hover:text-[#C9A227]" /></a>
               </div>
             </div>
           </div>
@@ -51,9 +53,12 @@ export default function Header() {
             </nav>
 
             <div className="flex items-center gap-4">
-              <Link href="/contact" className="hidden sm:flex items-center justify-center w-[130px] md:w-[150px] h-[40px] md:h-[46px] bg-[#C9A227] hover:bg-[#B8911F] text-white font-poppins font-semibold text-[12px] md:text-[13px] rounded-[4px] transition-colors">
+              <button 
+                onClick={openQuoteModal}
+                className="hidden sm:flex items-center justify-center w-[130px] md:w-[150px] h-[40px] md:h-[46px] bg-[#C9A227] hover:bg-[#B8911F] text-white font-poppins font-semibold text-[12px] md:text-[13px] rounded-[4px] transition-colors"
+              >
                 GET A QUOTE
-              </Link>
+              </button>
               <button className="lg:hidden text-[#1E3A5F] text-2xl" onClick={() => setOpen(true)} aria-label="Open menu">
                 <i className="fa-solid fa-bars" />
               </button>
@@ -74,9 +79,12 @@ export default function Header() {
             <Link key={l.href} href={l.href} onClick={() => setOpen(false)} className={`nav-link ${isActive(l.href) ? "active" : ""}`}>{l.label}</Link>
           ))}
         </nav>
-        <Link href="/contact" onClick={() => setOpen(false)} className="mt-10 h-[50px] flex items-center justify-center bg-[#C9A227] text-white font-poppins font-semibold text-[14px] rounded-[4px]">
+        <button 
+          onClick={() => { setOpen(false); openQuoteModal(); }}
+          className="mt-10 h-[50px] flex items-center justify-center bg-[#C9A227] text-white font-poppins font-semibold text-[14px] rounded-[4px]"
+        >
           GET A QUOTE
-        </Link>
+        </button>
       </aside>
     </>
   );

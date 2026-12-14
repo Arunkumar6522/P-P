@@ -67,7 +67,7 @@ export const products: Product[] = [
     description: "Indian turmeric is valued for its natural colour, flavour and curcumin content.",
     details: "We offer turmeric in different forms to meet various food, commercial and industrial requirements. Our product range includes turmeric fingers, turmeric bulbs, dried turmeric and turmeric powder. We also cater to pharmaceutical and industrial applications with products selected according to specific requirements, curcumin levels and applicable quality standards.",
     forms: ["Turmeric Fingers", "Turmeric Bulbs", "Dried Turmeric", "Turmeric Powder", "Turmeric for Pharmaceutical & Industrial Applications"],
-    image: "/images/hero-bg.png",
+    image: "/images/turmeric.jpg",
   },
   {
     id: "red-chilli",
@@ -76,7 +76,7 @@ export const products: Product[] = [
     details: "We offer selected varieties of dried whole red chilli and red chilli powder, with different levels of colour, pungency, size and other quality characteristics. Product selection can be based on buyer preferences and required specifications.",
     varieties: ["Guntur Sannam – S4 Type", "Ellachipuram Sannam – S4 Type", "Byadgi", "Hindupur – S7"],
     forms: ["Whole Dried Red Chilli", "Red Chilli Powder"],
-    image: "/images/hero-bg.png",
+    image: "/images/chilli.jpg",
   },
   {
     id: "mango",
@@ -85,7 +85,7 @@ export const products: Product[] = [
     details: "We offer fresh mangoes as well as processed and value-added mango products for different international market requirements. Our range includes fresh mangoes, mango slices preserved in brine, sun-dried mango slices and dehydrated mango products.",
     varieties: ["Banganapalli", "Imam Pasand", "Rumani", "Malgova", "Sendhoora", "Other varieties based on availability"],
     forms: ["Fresh Mangoes", "Mango Slices in Brine", "Sun-Dried Mango", "Dehydrated Mango"],
-    image: "/images/hero-bg.png",
+    image: "/images/mango.jpg",
   },
   {
     id: "other",
@@ -93,7 +93,7 @@ export const products: Product[] = [
     description: "Beyond spices and mangoes, we aim to expand our agricultural product portfolio.",
     details: "We source quality Indian agricultural commodities based on market demand, buyer specifications and supplier capabilities. Product availability and sourcing will be tailored to meet your specific requirements.",
     forms: ["Various agricultural products based on buyer requirements"],
-    image: "/images/hero-bg.png",
+    image: "/images/spices.jpg",
   },
 ];
 

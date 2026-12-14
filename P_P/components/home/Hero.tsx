@@ -6,7 +6,7 @@ export default function Hero() {
     <section className="relative w-full overflow-hidden bg-[#0F1F2F]">
       {/* Background images */}
       <div className="absolute inset-0">
-        <div className="absolute inset-0 bg-cover bg-center" style={{ backgroundImage: "url('/images/hero-bg.png')" }} />
+        <div className="absolute inset-0 bg-cover bg-center" style={{ backgroundImage: "url('/images/hero-bg.jpg')" }} />
       </div>
       <div
         className="absolute inset-0"

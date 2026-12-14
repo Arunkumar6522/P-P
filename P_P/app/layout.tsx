@@ -5,6 +5,7 @@ import "@fortawesome/fontawesome-free/css/all.min.css";
 import "./globals.css";
 import Header from "@/components/layout/Header";
 import Footer from "@/components/layout/Footer";
+import { QuoteModalProvider } from "@/components/QuoteModalProvider";
 import { site } from "@/lib/site";
 
 const inter = Inter({ subsets: ["latin"], weight: ["400", "500", "600"], variable: "--font-inter" });
@@ -14,7 +15,7 @@ const playfair = Playfair_Display({ subsets: ["latin"], weight: ["600", "700"], 
 export const metadata: Metadata = {
   title: { default: `${site.legalName} | ${site.tagline}`, template: `%s | ${site.name}` },
   description:
-    "P&P Prime Exim – your trusted global trade partner. Importing and exporting quality products with sourcing, documentation and logistics handled end to end.",
+    "P&P Prime Exim – India-based exporter of premium spices and agricultural products. Quality turmeric, red chilli, mangoes and more.",
   icons: {
     icon: "/image.png",
     shortcut: "/image.png",
@@ -40,9 +41,11 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         </Script>
       </head>
       <body suppressHydrationWarning>
-        <Header />
-        <main className="pt-[80px] md:pt-[136px] page-fade">{children}</main>
-        <Footer />
+        <QuoteModalProvider>
+          <Header />
+          <main className="pt-[80px] md:pt-[136px] page-fade">{children}</main>
+          <Footer />
+        </QuoteModalProvider>
       </body>
     </html>
   );
